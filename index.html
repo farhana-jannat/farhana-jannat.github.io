@@ -1,116 +1,171 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Farhana Jannat Mim | Academic Portfolio</title>
-<meta name="description" content="Academic and research portfolio of Farhana Jannat Mim, Food and Nutrition Engineering student at Daffodil International University.">
-<style>
-:root{--green:#176b50;--dark:#123d32;--light:#f3f8f5;--text:#263b35;--muted:#687a73}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:var(--text);line-height:1.7;background:#fff}
-nav{position:sticky;top:0;background:#fff;z-index:10;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 12px #0000000c}
-.logo{font-weight:800;color:var(--green);font-size:20px}
-nav a{color:var(--text);text-decoration:none;margin-left:18px;font-size:13px;font-weight:600}
-nav a:hover{color:var(--green)}
-.hero{background:var(--light);padding:70px 9%;display:flex;align-items:center;gap:48px;min-height:430px}
-.hero img{width:210px;height:210px;flex:0 0 210px;object-fit:cover;border-radius:50%;border:6px solid white;box-shadow:0 8px 30px #123d3220}
-.hero h1{font-size:clamp(32px,5vw,44px);color:var(--dark);line-height:1.2;margin:12px 0}
-.tagline{color:var(--green);font-weight:700;letter-spacing:1.5px;font-size:12px;text-transform:uppercase}
-.hero p{max-width:650px;color:var(--muted);margin:12px 0}
-.btn{display:inline-block;background:var(--green);color:white;padding:10px 22px;border-radius:5px;text-decoration:none;margin-top:12px;font-size:14px}
-section{padding:62px 9%;scroll-margin-top:75px}
-section:nth-of-type(even){background:#fbfdfb}
-.heading{font-size:27px;color:var(--dark);margin-bottom:22px}
-.heading:after{content:"";display:block;width:48px;height:3px;background:var(--green);margin-top:8px}
-p{margin-bottom:12px}
-.muted{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.card{background:white;border:1px solid #e5eee8;border-radius:9px;padding:22px;box-shadow:0 4px 15px #123d3208}
-.card h3{color:var(--green);font-size:17px;margin-bottom:8px}
-.card p{font-size:14px;color:var(--muted)}
-ul{padding-left:20px}
-li{margin:7px 0}
-.pill{display:inline-block;background:#e8f3ed;color:var(--green);padding:5px 11px;border-radius:20px;font-size:12px;margin:4px}
-.result{font-size:25px;color:var(--green);font-weight:800}
-footer{text-align:center;background:var(--dark);color:white;padding:28px 15px}
-footer p{color:#d3e2da;font-size:13px;margin:0}
-@media(max-width:700px){
- nav{align-items:flex-start;gap:10px;flex-direction:column}
- nav div{display:flex;flex-wrap:wrap;gap:10px}
- nav a{margin:0;font-size:12px}
- .hero{flex-direction:column;text-align:center;padding:48px 7%;gap:22px}
- .hero img{width:175px;height:175px;flex-basis:175px}
- .hero h1{font-size:32px}
- section{padding:46px 7%}
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b46">
+  <meta name="description" content="Academic, research and leadership portfolio of Farhana Jannat Mim, Nutrition and Food Engineering student at Daffodil International University.">
+  <title>Farhana Jannat Mim | Academic & Research Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .publication-grid,.skills-grid,.credential-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+    .publication-card,.skill-panel,.credential-card,.role-card{background:#fff;border:1px solid rgba(16,43,70,.12);padding:25px;border-radius:4px;box-shadow:0 12px 35px rgba(16,43,70,.045)}
+    .publication-card h3,.credential-card h3,.role-card h3{font-family:'Playfair Display',serif;font-size:1.22rem;line-height:1.4;margin:10px 0}
+    .publication-card p,.credential-card p,.role-card p{color:#617080;line-height:1.7}
+    .status-label{display:inline-block;font-size:.68rem;letter-spacing:.12em;font-weight:700;color:#a16d36;text-transform:uppercase}
+    .pub-journal{font-weight:700;color:#17344e!important;margin-top:12px}
+    .semester-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}
+    .semester-item{background:rgba(255,255,255,.65);border:1px solid rgba(16,43,70,.12);padding:12px;text-align:center}
+    .semester-item span{display:block;color:#697888;font-size:.72rem}.semester-item strong{font-size:1.12rem;color:#102b46}
+    .skill-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.skill-tags span{background:#edf2f5;color:#28465f;padding:8px 12px;border-radius:30px;font-size:.82rem}
+    .role-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+    .compact-list{padding-left:19px;color:#617080;line-height:1.85}.compact-list li{margin:5px 0}
+    .cv-inline{display:inline-flex;align-items:center;gap:9px;margin-top:18px;font-weight:700;color:#a16d36;text-decoration:none}
+    .cv-inline:hover{text-decoration:underline}
+    .reference-block{margin-top:26px;padding:24px;border-left:3px solid #b68a55;background:#f3f5f6}
+    .reference-block p{margin:6px 0;color:#536476;line-height:1.7}
+    @media(max-width:700px){.publication-grid,.skills-grid,.credential-grid,.role-list{grid-template-columns:1fr}.semester-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  </style>
 </head>
 <body>
-<nav>
- <div class="logo">FJM.</div>
- <div>
-  <a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a>
-  <a href="#projects">Projects</a><a href="#leadership">Leadership</a><a href="#contact">Contact</a>
- </div>
-</nav>
-<header class="hero">
- <img src="./pformal%20pic.png" alt="Farhana Jannat Mim profile photo">
- <div>
-  <div class="tagline">Food & Nutrition Engineering | Research Enthusiast</div>
-  <h1>Farhana Jannat Mim</h1>
-  <p>Final-year Food and Nutrition Engineering student at Daffodil International University, interested in food safety, food processing, public health nutrition and interdisciplinary research.</p>
-  <a class="btn" href="#about">Explore My Profile</a>
- </div>
-</header>
-<section id="about">
- <h2 class="heading">About Me</h2>
- <p>I am a Food and Nutrition Engineering student at Daffodil International University with a strong interest in research, scientific communication and public health. My academic interests focus on understanding food-related challenges and exploring evidence-based solutions for healthier and safer communities.</p>
- <p>I enjoy research activities, academic collaboration, public speaking and organizing student-led initiatives. I aspire to contribute to meaningful research connecting food, nutrition, health and technology.</p>
- <div class="grid">
-  <div class="card"><h3>Academic Profile</h3><p>Final-Year Student<br>Food and Nutrition Engineering<br>Daffodil International University</p></div>
-  <div class="card"><h3>Current Role</h3><p>General Secretary<br>DIU Research Society (DIURS)</p></div>
- </div>
-</section>
-<section id="education">
- <h2 class="heading">Education</h2><div class="grid">
-  <div class="card"><h3>B.Sc. in Food and Nutrition Engineering</h3><p>Daffodil International University</p><div class="result">3.65 / 4.00</div><p>Current CGPA | Expected graduation: 2027</p></div>
-  <div class="card"><h3>Higher Secondary Certificate (HSC)</h3><p>Professor Shahjahan Ali School & College</p><div class="result">5.00 / 5.00</div><p>GPA</p></div>
-  <div class="card"><h3>Secondary School Certificate (SSC)</h3><p>Professor Shahjahan Ali School & College</p><div class="result">5.00 / 5.00</div><p>GPA</p></div>
- </div>
-</section>
-<section id="research">
- <h2 class="heading">Research Interests</h2>
- <p class="muted">Interdisciplinary areas connecting food systems, nutrition, public health and emerging technologies.</p>
- <span class="pill">Food Safety & Microbiology</span><span class="pill">Food Processing</span><span class="pill">Public Health Nutrition</span><span class="pill">AI in Personalized Nutrition</span><span class="pill">Food Security</span><span class="pill">Climate Change & Nutrition</span><span class="pill">Dietary Behaviour</span>
-</section>
-<section id="projects">
- <h2 class="heading">Research Projects</h2><div class="grid">
-  <div class="card"><h3>Microbial Safety of Household-Stored Cooked Foods</h3><p>Exploring microbial risks in commonly consumed cooked foods under different household storage, refrigeration and reheating conditions.</p><span class="pill">Food Safety</span><span class="pill">Microbiology</span></div>
-  <div class="card"><h3>Food Security among Climate-Vulnerable Riverine Communities</h3><p>Investigating food security, dietary practices and disaster risk management capacity among riverine communities in Bangladesh.</p><span class="pill">Food Security</span><span class="pill">Climate</span></div>
-  <div class="card"><h3>Climate Change and Tea Workers</h3><p>Exploring climate exposure, adaptive capacity and food security among tea workers in Sreemangal, Bangladesh.</p><span class="pill">Nutrition</span><span class="pill">Climate Adaptation</span></div>
- </div>
-</section>
-<section id="publications">
- <h2 class="heading">Publications & Research in Progress</h2>
- <div class="card"><h3>Ongoing Research</h3><p>Currently engaged in research projects and manuscript development in food safety, food security, climate change and nutrition.</p><p class="muted">Publication details and DOI links will be added after publication or formal acceptance.</p></div>
-</section>
-<section id="leadership">
- <h2 class="heading">Leadership & Activities</h2>
- <div class="card"><h3>General Secretary — DIU Research Society (DIURS)</h3><p>Daffodil International University</p><p>Contributing to research-focused student engagement, academic grooming sessions, research awareness activities and organizational coordination.</p></div>
-</section>
-<section id="achievements">
- <h2 class="heading">Conferences & Achievements</h2>
- <div class="card"><p>Participating in research presentations, academic events, student-led initiatives and research communication activities.</p><p class="muted">Specific conference names, awards and certificates can be added here.</p></div>
-</section>
-<section id="contact">
- <h2 class="heading">Contact</h2>
- <p>Interested in research collaboration, academic discussion and meaningful opportunities in food and nutrition research.</p>
- <p><strong>University:</strong> Daffodil International University</p>
- <p><strong>Department:</strong> Food and Nutrition Engineering</p>
- <p><strong>GitHub:</strong> <a href="https://github.com/farhana-jannat" target="_blank" rel="noopener">farhana-jannat</a></p>
-</section>
-<footer><p>© 2026 Farhana Jannat Mim | Academic Portfolio</p><p>Research Today, A Better Tomorrow.</p></footer>
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Farhana Jannat Mim home"><span class="brand-mark">FJM</span><span class="brand-copy">Academic <b>& Research</b></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#leadership">Leadership</a><a href="#achievements">Achievements</a><a href="#training">Training</a><a href="#skills">Skills</a><a href="#gallery">Gallery</a><a href="#contact" class="nav-contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> NUTRITION & FOOD ENGINEERING · RESEARCH</div>
+        <p class="hero-kicker">Academic & Research Portfolio</p>
+        <h1>Farhana<br><em>Jannat Mim</em></h1>
+        <p class="hero-lead">Nutrition and Food Engineering student at Daffodil International University, engaged in academic research, field data collection, student leadership and research communication.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#research">Explore Research <span>↗</span></a><a class="button button-quiet" href="assets/documents/Farhana_Jannat_Mim_CV.pdf" target="_blank" rel="noopener">View CV <span>↓</span></a></div>
+        <div class="hero-meta"><span>Gazipur, Bangladesh</span><span class="meta-separator"></span><span>Daffodil International University</span></div>
+      </div>
+      <div class="hero-visual reveal"><div class="portrait-frame"><img src="assets/images/pformal-pic.png" alt="Portrait of Farhana Jannat Mim"></div><div class="portrait-note"><span class="note-line"></span><span>Food · Nutrition · Research</span></div><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div></div>
+      <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="intro-band"><div class="section-shell intro-grid reveal"><p class="intro-label">RESEARCH PROFILE</p><p class="intro-statement">Exploring the connections between <strong>food, nutrition, public health</strong> and evidence-based solutions for healthier communities.</p><div class="intro-side">RESEARCH<br>FIELDWORK<br>STUDENT LEADERSHIP</div></div></section>
+
+    <section class="content-section section-shell" id="about">
+      <div class="section-heading reveal"><p class="section-index">01 / ABOUT</p><h2>Curious by nature.<br><em>Research-oriented.</em></h2><p class="section-summary">A snapshot of my academic background, research interests and student engagement.</p></div>
+      <div class="about-layout">
+        <div class="about-text reveal"><p>I am a Nutrition and Food Engineering student at Daffodil International University. My academic and research activities have given me opportunities to engage with field-level data collection, research communication, academic programmes and student-led initiatives.</p><p>I am interested in developing my research skills and contributing to work related to nutrition, food, health and evidence-based approaches. I value teamwork, continuous learning, responsible data collection and clear scientific communication.</p><div class="interest-list"><span>Nutrition Science</span><span>Food & Public Health</span><span>Academic Research</span><span>Research Methodology</span><span>Data Collection</span><span>Dietary Practices</span><span>Food Safety</span></div></div>
+        <aside class="profile-card reveal"><div class="profile-card-top"><span class="card-overline">AT A GLANCE</span><span class="card-number">FJM / 01</span></div><div class="profile-stat"><span class="stat-label">Academic status</span><strong>Student</strong></div><div class="profile-stat"><span class="stat-label">Programme</span><strong>Nutrition and Food Engineering</strong></div><div class="profile-stat"><span class="stat-label">Institution</span><strong>Daffodil International University</strong></div><div class="profile-stat"><span class="stat-label">Current leadership role</span><strong>General Secretary, DIU Research Society</strong></div><div class="profile-card-bottom">ACADEMIC PROFILE · BANGLADESH</div></aside>
+      </div>
+    </section>
+
+    <section class="content-section soft-section" id="education"><div class="section-shell">
+      <div class="section-heading reveal"><p class="section-index">02 / EDUCATION</p><h2>Academic <em>journey.</em></h2><p class="section-summary">Education and semester-wise academic results as stated in my CV.</p></div>
+      <div class="education-grid">
+        <article class="education-card featured reveal"><div class="edu-top"><span>01</span><span class="edu-tag">UNDERGRADUATE</span></div><h3>Nutrition and Food Engineering</h3><p>Daffodil International University, DSC, Birulia, Savar, Dhaka-1216</p><div class="edu-foot"><span>Study period</span><strong>June 2023 – Present</strong></div><div class="semester-list"><div class="semester-item"><span>1st Semester</span><strong>3.55</strong></div><div class="semester-item"><span>2nd Semester</span><strong>3.27</strong></div><div class="semester-item"><span>3rd Semester</span><strong>3.63</strong></div><div class="semester-item"><span>4th Semester</span><strong>3.85</strong></div><div class="semester-item"><span>5th Semester</span><strong>3.86</strong></div><div class="semester-item"><span>6th Semester</span><strong>3.88</strong></div><div class="semester-item"><span>7th Semester</span><strong>3.52</strong></div><div class="semester-item"><span>8th Semester</span><strong>3.83</strong></div></div><p class="card-footnote">Semester SGPA values are shown individually; no cumulative CGPA is stated here.</p></article>
+        <article class="education-card reveal"><div class="edu-top"><span>02</span><span class="edu-tag">HIGHER SECONDARY</span></div><h3>Higher Secondary Certificate (HSC)</h3><p>Professor Shahjahan Ali School & College, Mouchak, Gazipur</p><div class="edu-result"><strong>5.00</strong><span>/ 5.00<br>GPA</span></div><div class="edu-foot"><span>Academic year</span><strong>2020 – 2021</strong></div></article>
+        <article class="education-card reveal"><div class="edu-top"><span>03</span><span class="edu-tag">SECONDARY</span></div><h3>Secondary School Certificate (SSC)</h3><p>Professor Shahjahan Ali School & College, Mouchak, Gazipur</p><div class="edu-result"><strong>5.00</strong><span>/ 5.00<br>GPA</span></div><div class="edu-foot"><span>Academic year</span><strong>2018 – 2019</strong></div></article>
+      </div>
+    </div></section>
+
+    <section class="content-section section-shell" id="research">
+      <div class="section-heading reveal"><p class="section-index">03 / RESEARCH</p><h2>Research interests<br>& <em>selected work.</em></h2><p class="section-summary">Research topics and project work represented in my portfolio and CV.</p></div>
+      <div class="research-feature reveal"><div class="research-feature-copy"><span class="research-type">RESEARCH POSTER</span><h3>Determination of Bacterial Contamination of Selected Cooked Food under Different Household Practices in Bangladesh</h3><p>Research work examining bacterial contamination in selected cooked foods under different household practices.</p><div class="tag-row"><span>Food Safety</span><span>Microbiology</span><span>Household Practices</span></div></div><div class="research-feature-image"><img src="assets/images/poster-presentation-and-research-paper.jpeg" alt="Research poster presentation on bacterial contamination of cooked food"></div></div>
+      <div class="research-grid">
+        <article class="research-card reveal"><div class="research-card-image"><img src="assets/images/conf-paper-4-10-26.jpeg" alt="Research poster on nutrition knowledge and dietary practices"></div><div class="research-card-copy"><span class="research-type">RESEARCH WORK</span><h3>Modeling the Influence of Nutrition Knowledge, Attitudes, and Social Norms on Dietary Practices among University Students: A Study from Bangladesh</h3><p>Research topic examining the relationship between nutrition knowledge, attitudes, social norms and dietary practices among university students.</p><div class="tag-row"><span>Public Health Nutrition</span><span>Dietary Behaviour</span></div></div></article>
+        <article class="research-card research-card-text reveal"><span class="research-type">PAID RESEARCH PROJECT · 2026</span><h3>IYCF Promotion at EPI Centres in Bangladesh</h3><p>Worked as a Data Enumerator in a two-month paid research project, conducting field-level baseline survey data collection using KoboToolbox and following research protocols.</p><div class="tag-row"><span>Field Survey</span><span>KoboToolbox</span><span>Data Quality</span></div></article>
+        <article class="research-card research-card-text reveal"><span class="research-type">RESEARCH PROJECT</span><h3>Food Security among Climate-Vulnerable Riverine Communities</h3><p>Research project presented in the earlier portfolio, focused on food security and vulnerability among riverine communities in Bangladesh.</p><div class="tag-row"><span>Food Security</span><span>Climate</span></div></article>
+        <article class="research-card research-card-text reveal"><span class="research-type">RESEARCH PROJECT</span><h3>Climate Change and Tea Workers</h3><p>Research project presented in the earlier portfolio, exploring climate exposure and food security among tea workers in Sreemangal, Bangladesh.</p><div class="tag-row"><span>Nutrition</span><span>Climate Adaptation</span></div></article>
+      </div>
+      <div class="research-note reveal"><span class="note-symbol">i</span><p>Manuscripts listed in the Publications section are identified as submitted/under review in my CV; they are not described as published articles.</p></div>
+    </section>
+
+    <section class="content-section soft-section" id="publications"><div class="section-shell">
+      <div class="section-heading reveal"><p class="section-index">04 / PUBLICATIONS</p><h2>Submitted research<br>& <em>manuscripts.</em></h2><p class="section-summary">Journal titles and manuscript titles transcribed from the CV.</p></div>
+      <div class="publication-grid">
+        <article class="publication-card reveal"><span class="status-label">Submitted / Under Review</span><h3>From Roads to Toxic Wastelands. Exposing the Health, Environmental and Policy of Waste Disposal in industrial Quarters in Savar, Dhaka.</h3><p class="pub-journal">Journal of Urban Management</p></article>
+        <article class="publication-card reveal"><span class="status-label">Submitted / Under Review</span><h3>Modeling the Influence of Nutrition Knowledge, Attitudes, and Social Norms on Dietary Practices among University Students: A Study from Bangladesh.</h3><p class="pub-journal">MDPI</p></article>
+        <article class="publication-card reveal"><span class="status-label">Submitted / Under Review</span><h3>Sex-specific associations of adiposity, sleep duration, and physical exercise with hypertension among patients with type 2 diabetes in Bangladesh: a hospital-based cross-sectional study</h3><p class="pub-journal">The Journal of Clinical Hypertension</p></article>
+        <article class="publication-card reveal"><span class="status-label">Submitted / Under Review</span><h3>Short Sleep and Physical Inactivity Are Associated with Poor Self-Rated Health Among University Students: A Cross-Sectional Study</h3><p class="pub-journal">Journal of Emerging Global Health</p></article>
+      </div>
+    </div></section>
+
+    <section class="content-section section-shell" id="experience"><div class="section-heading reveal"><p class="section-index">05 / EXPERIENCE</p><h2>Research, fieldwork<br>& <em>campus involvement.</em></h2><p class="section-summary">Roles and activities with dates and descriptions available in my CV.</p></div>
+      <div class="role-list">
+        <article class="role-card reveal"><span class="research-type">FIELD RESEARCH · 2 MONTHS</span><h3>Data Enumerator</h3><p><strong>IYCF Promotion at EPI Centres in Bangladesh, 2026</strong></p><ul class="compact-list"><li>Conducted field-level baseline survey data collection using KoboToolbox.</li><li>Ensured accurate and complete data collection following research protocols.</li></ul><img src="assets/images/data-enumerator.jpeg" alt="Data enumerator activity"></article>
+        <article class="role-card reveal"><span class="research-type">VOLUNTEER EXPERIENCE</span><h3>Volunteer Cycle Assistant</h3><p>Daffodil International University · March 2024 – June 2024</p><ul class="compact-list"><li>Greeted visitors and directed them to designated areas.</li><li>Completed assigned work to agreed standards and specifications.</li></ul><img src="assets/images/filed-data-collector.jpeg" alt="Volunteer and field activity"></article>
+        <article class="role-card reveal"><span class="research-type">STUDENT EXPERIENCE</span><h3>Student</h3><p>Daffodil International University · June 2023 – Present</p><ul class="compact-list"><li>Balanced academic study with sports and volunteer activities.</li><li>Engaged in additional learning through extracurricular activities and courses.</li></ul></article>
+        <article class="role-card reveal"><span class="research-type">STUDENT MEMBERSHIP</span><h3>General Member</h3><p>DIU Health & Fitness Club · March 2024 – Present</p><p>DIU NFE Club · August 2023 – Present</p></article>
+      </div>
+    </section>
+
+    <section class="content-section soft-section" id="leadership"><div class="section-shell">
+      <div class="section-heading reveal"><p class="section-index">06 / LEADERSHIP</p><h2>Academic engagement<br>& <em>student leadership.</em></h2><p class="section-summary">Leadership responsibilities at Daffodil International University Research Society.</p></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">OCTOBER 2026 – PRESENT</div><h3>General Secretary</h3><p>Daffodil International University Research Society (DIURS)</p><img src="assets/images/promotion-as-gs-1.jpeg" alt="General Secretary profile graphic"></article>
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">SEPTEMBER 2024 – OCTOBER 2026</div><h3>Joint Secretary</h3><p>Daffodil International University Research Society</p><img src="assets/images/joint-secretary-at-2025.jpeg" alt="Joint Secretary profile graphic"></article>
+      </div>
+      <div class="research-note reveal"><span class="note-symbol">+</span><p>Conducted the DIURS programme “The Data Detective: Discovering the Science of Research — From Sampling to Data Collection.”</p></div>
+      <div class="programme-grid">
+        <figure class="programme-card reveal"><img src="assets/images/organize-the-programme-meet-the-reseracher-aug-14-2025.jpeg" alt="Meet the Researcher programme"><figcaption><span>PROGRAMME ORGANIZATION</span><strong>Meet the Researcher</strong><small>14 August 2025</small></figcaption></figure>
+        <figure class="programme-card reveal"><img src="assets/images/organize-the-programmme-ambition-to-achivemnet-canadian-dream-jan23-2025.jpeg" alt="Ambition to Achievement programme"><figcaption><span>PROGRAMME ORGANIZATION</span><strong>Ambition to Achievement: Canadian Dream</strong><small>23 January 2025</small></figcaption></figure>
+        <figure class="programme-card reveal"><img src="assets/images/organizing-the-programme-navigation-of-global-research-career.jpeg" alt="Navigation of Global Research Career programme"><figcaption><span>PROGRAMME ORGANIZATION</span><strong>Navigation of Global Research Career</strong></figcaption></figure>
+        <figure class="programme-card reveal"><img src="assets/images/organaize-the-programme-reserch-foundation-1.jpeg" alt="Research Foundation programme"><figcaption><span>PROGRAMME ORGANIZATION</span><strong>Research Foundation</strong></figcaption></figure>
+      </div>
+    </div></section>
+
+    <section class="content-section dark-section" id="achievements"><div class="section-shell">
+      <div class="section-heading light-heading reveal"><p class="section-index">07 / ACHIEVEMENTS</p><h2>Recognition & <em>milestones.</em></h2><p class="section-summary">Awards and recognitions recorded in the CV and portfolio materials.</p></div>
+      <div class="award-grid">
+        <article class="award-card award-main reveal"><div class="award-label">SPECIAL AWARD</div><h3>Outstanding Patent Idea</h3><p>“Real-Time Micronutrient Deficiency Mapping Using Wearable Biosensors and Mobile Health Platforms.”</p><div class="award-value">160 <span>USD</span></div><small>Special award as stated in CV</small><img src="assets/images/special-award-recived-patent-1.jpeg" alt="Special award for patent idea"></article>
+        <article class="award-card reveal"><div class="award-label">TEAM RECOGNITION</div><h3>Champion – Club Enrollment Programme</h3><p>DIU Research Society</p><img src="assets/images/champion-of-club-enrollment-programme-diu-2026.jpeg" alt="Club enrollment programme champion photograph"></article>
+        <article class="award-card reveal"><div class="award-label">POSTER PRESENTATION · 2025</div><h3>DIU-DoR Poster Presentation</h3><p>Certificate of participation</p><img src="assets/images/dor-poster-presentation.jpeg" alt="DIU Division of Research poster presentation"></article>
+        <article class="award-card reveal"><div class="award-label">CONFERENCE PARTICIPATION</div><h3>1st Conference on Innovation in Food, Health and Nutrition for Sustainable Development</h3><p>Certificate of participation</p><img src="assets/images/conf-participation.jpeg" alt="Conference participation certificate"></article>
+      </div>
+      <div class="award-gallery reveal"><img src="assets/images/2nd-time-champion-of-club-enrollment-programme.jpeg" alt="Club enrollment team recognition"><img src="assets/images/champion-club-enrollment.jpeg" alt="Club enrollment programme recognition"><img src="assets/images/present-at-club-partner-organizer.jpeg" alt="Club partner and organizer activity"></div>
+    </div></section>
+
+    <section class="content-section section-shell" id="training"><div class="section-heading reveal"><p class="section-index">08 / TRAINING & CERTIFICATIONS</p><h2>Learning & <em>development.</em></h2><p class="section-summary">Training, workshops, seminars and certificates listed in my CV.</p></div>
+      <div class="training-grid">
+        <article class="training-card reveal"><div class="training-count">01</div><div><span class="research-type">TRAINING</span><h3>Nutrition Science</h3><p>Two-month training certified by 20 Minute Medical.</p></div><img src="assets/images/qualitative-methodology.jpeg" alt="Training certificate"></article>
+        <article class="training-card reveal"><div class="training-count">02</div><div><span class="research-type">TRAINING</span><h3>Qualitative Research Methodology and Data Analysis Using NVivo Software</h3><p>Organized by the Center of Advanced Research.</p></div><img src="assets/images/qualitative-methodology.jpeg" alt="Qualitative research methodology training certificate"></article>
+        <article class="training-card reveal"><div class="training-count">03</div><div><span class="research-type">WORKSHOP</span><h3>Research Boot Camp</h3><p>Research learning and academic development programme.</p></div><img src="assets/images/participation-of-research-boot-camp.jpeg" alt="Research Boot Camp certificate"></article>
+      </div>
+      <div class="credential-grid">
+        <article class="credential-card reveal"><h3>Workshops & seminars</h3><ul class="compact-list"><li>“গবেষণায় হাতেখড়ি” workshop at DIUSAF — December 2024</li><li>GRE workshop at DIUSAF — December 2024</li><li>“Essential GRE Preparation” seminar — December 2024</li><li>“Academic Writing for Research Excellence” — November 2024</li><li>“Research Proposal Development” — November 2024</li><li>“Benefits of Blood Donation” — November 2024</li></ul></article>
+        <article class="credential-card reveal"><h3>Additional certificates & participation</h3><ul class="compact-list"><li>Voluntary Blood Donation Campaign, DIU</li><li>“Meet the Researchers: A Platform for Research Proposal Presentation”</li><li>Certificate of appreciation from “ROWSHAN ARA SCHOLAR GARDEN-1”</li><li>DIU Study Abroad Forum GRE event</li><li>International Leadership Competition 1.0</li><li>DIU-DoR Poster Presentation 2025</li><li>1st Conference on Innovation in Food, Health and Nutrition for Sustainable Development</li></ul></article>
+      </div>
+    </section>
+
+    <section class="content-section soft-section" id="skills"><div class="section-shell"><div class="section-heading reveal"><p class="section-index">09 / SKILLS</p><h2>Skills & <em>capabilities.</em></h2><p class="section-summary">Skills stated in my CV, organised by area.</p></div>
+      <div class="skills-grid">
+        <article class="skill-panel reveal"><h3>Research & technical</h3><div class="skill-tags"><span>Academic Research</span><span>SPSS</span><span>Mendeley</span><span>MS Word</span><span>PowerPoint</span><span>Excel</span><span>Google Docs</span><span>Google Sheets</span><span>Google Slides</span><span>Web Browsing</span><span>KoboToolbox</span></div></article>
+        <article class="skill-panel reveal"><h3>Professional</h3><div class="skill-tags"><span>Time Management</span><span>Problem Solving</span><span>Innovative Thinking</span><span>Leadership</span><span>Management</span><span>Teamwork</span></div></article>
+        <article class="skill-panel reveal"><h3>Languages</h3><div class="skill-tags"><span>Bengali — Native</span><span>English — Speaking</span><span>English — Writing</span><span>English — Listening</span></div></article>
+      </div>
+    </div></section>
+
+    <section class="content-section section-shell" id="gallery"><div class="section-heading reveal"><p class="section-index">10 / GALLERY</p><h2>Research, leadership<br>& <em>academic moments.</em></h2><p class="section-summary">Selected original photographs and materials from research, leadership and academic activities.</p></div>
+      <div class="gallery-grid">
+        <figure class="gallery-item gallery-wide reveal"><img src="assets/images/meeting-with-patent-office-patent-progress.jpeg" alt="Meeting related to patent progress"><figcaption>Meeting related to patent progress</figcaption></figure>
+        <figure class="gallery-item reveal"><img src="assets/images/organizer.jpeg" alt="Programme organizer photograph"><figcaption>Programme organizing activity</figcaption></figure>
+        <figure class="gallery-item reveal"><img src="assets/images/rclub-enrollment-registration.jpeg" alt="Research club enrollment registration"><figcaption>Research Society enrollment</figcaption></figure>
+        <figure class="gallery-item reveal"><img src="assets/images/methodology-presentation.jpeg" alt="Research methodology presentation"><figcaption>Research methodology presentation</figcaption></figure>
+        <figure class="gallery-item reveal"><img src="assets/images/conf-paper-4-10-26.jpeg" alt="Conference research poster"><figcaption>Conference research poster</figcaption></figure>
+        <figure class="gallery-item reveal"><img src="assets/images/organaize-the-programme-reserch-foundation-1.jpeg" alt="Research Foundation programme"><figcaption>Research Foundation programme</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact"><div class="contact-copy reveal"><p class="section-index">11 / CONTACT</p><h2>Let’s connect<br><em>through research.</em></h2><p>Open to academic discussion, research collaboration and opportunities to learn and contribute in nutrition, food and public health research.</p><a class="button button-light" href="mailto:mim2307121017@diu.edu.bd">Email me <span>↗</span></a><a class="cv-inline" href="assets/documents/Farhana_Jannat_Mim_CV.pdf" target="_blank" rel="noopener">Download my CV (PDF) ↗</a></div>
+      <div class="contact-details"><div class="contact-row"><span>EMAIL</span><a href="mailto:mim2307121017@diu.edu.bd">mim2307121017@diu.edu.bd</a></div><div class="contact-row"><span>PHONE</span><a href="tel:+8801906549637">+880 1906-549637</a></div><div class="contact-row"><span>LINKEDIN</span><a href="https://www.linkedin.com/in/farhana-jannat-mim-707a8834a" target="_blank" rel="noopener">Professional profile ↗</a></div><div class="contact-row"><span>ORCID</span><a href="https://orcid.org/0009-0007-1179-3420" target="_blank" rel="noopener">0009-0007-1179-3420 ↗</a></div><div class="contact-row"><span>LOCATION</span><strong>Gazipur, Bangladesh</strong></div></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">FJM</span><span class="brand-copy">Academic <b>& Research</b></span></a><p>© 2026 Farhana Jannat Mim · Academic Portfolio</p><a href="#home" class="back-top">Back to top ↑</a></footer>
+  <script src="js/script.js"></script>
 </body>
-</html
+</html>
